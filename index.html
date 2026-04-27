@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Naufal Nur Fauzi - Web Developer & Sarjana Komputer dari Bandung, Indonesia">
+    <title>Naufal Nur Fauzi | Web Developer Portfolio</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">&lt;Naufal Porto/&gt;</div>
+            <div class="menu-icon" id="menuIcon"><i class="fas fa-bars"></i></div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang</a>
+                <a href="#skills">Keahlian</a>
+                <a href="#projects">Proyek</a>
+                <a href="#contact">Kontak</a>
+            </div>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+                <span>Mode</span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge"><i class="fas fa-code"></i> Web Developer</span>
+                    <h1>Halo, Saya <span class="highlight">Naufal Nur Fauzi</span></h1>
+                    <div class="typed-text" id="typedOutput"></div>
+                    <p class="hero-desc">Membangun antarmuka web modern yang cepat, responsif, dan penuh estetika. Saya membantu brand dan perusahaan mewujudkan ide digital menjadi nyata.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Hubungi Saya</a>
+                        <a href="#projects" class="btn btn-outline"><i class="fas fa-arrow-down"></i> Lihat Proyek</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="avatar">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title fade-up">Tentang Saya</h2>
+                <div class="about-container fade-up">
+                    <div class="about-text">
+                        <i class="fas fa-quote-left" style="font-size: 2rem; color: var(--accent); opacity: 0.7;"></i>
+                        <p>IT Specialist dan Web Developer dengan keahlian dalam pengembangan sistem berbasis web, manajemen
+                        infrastruktur IT, serta integrasi solusi digital untuk mendukung operasional bisnis. Berpengalaman dalam
+                        mengelola seluruh siklus pengembangan sistem dengan fokus pada stabilitas, performa, dan efisiensi. Memiliki
+                        kemampuan analisis dan problem solving yang kuat serta cepat beradaptasi dengan teknologi baru.
+                        </p>
+                        <div class="info-list">
+                            <div><i class="fas fa-map-marker-alt"></i> Bandung, Indonesia</div>
+                            <div><i class="fas fa-envelope"></i> naufal.nur.fauzii@gmail.com</div>
+                            <div><i class="fas fa-laptop-code"></i> Tersedia untuk kolaborasi</div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <h3>Filosofi </h3>
+                        <p>"Menggabungkan logika, desain, dan kebutuhan pengguna adalah inti dari pekerjaan saya. Saya percaya bahwa kode yang baik bukan hanya efisien, tetapi juga mampu menyelesaikan masalah secara nyata dan berkelanjutan."</p>
+                        <div class="achievement-badge">
+                            <span><i class="fas fa-check"></i> 15+ Proyek Selesai</span>
+                            <span><i class="fas fa-check"></i>10+ Klien Puas</span>
+                            <span><i class="fas fa-check"></i>24/7 Dukungan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section (Statis HTML/CSS) -->
+        <section id="skills">
+            <div class="container">
+                <h2 class="section-title fade-up">Keahlian Teknis</h2>
+                <div class="skills-grid fade-up">
+                    <div class="skill-card"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                    <div class="skill-card"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                    <div class="skill-card"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                    <div class="skill-card"><i class="fab fa-react"></i><span>React</span></div>
+                    <div class="skill-card"><i class="fas fa-wind"></i><span>Tailwind</span></div>
+                    <div class="skill-card"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                    <div class="skill-card"><i class="fab fa-git-alt"></i><span>Git</span></div>
+                    <div class="skill-card"><i class="fab fa-figma"></i><span>Figma</span></div>
+                    <div class="skill-card"><i class="fas fa-database"></i><span>MySQL</span></div>
+                    <div class="skill-card"><i class="fa-brands fa-laravel"></i><span>Laravel</span></div>
+                    <!-- <div class="skill-card"><i class="fab fa-microchip-ai"></i><span>AI</span></div> -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Statis HTML/CSS) -->
+        <section id="projects">
+            <div class="container">
+                <h2 class="section-title fade-up">Portofolio Saya</h2>
+                <div class="projects-grid fade-up">
+                    <!-- Project 1: Portfolio Website Ini -->
+                    <div class="project-card">
+                        <div class="project-img"><img src="assets/portof2.png" alt=""></div>
+                        <div class="project-info">
+                            <h3>Company Profile Website</h3>
+                            <p>Website profil perusahaan yang menampilkan informasi tentang bisnis, layanan, dan tim.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Font Awesome</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/NaufalNurFauziii/lspetwebsite" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                                <a href="https://lsp-et.com" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-img"><img src="assets/websolution-assets.png" alt=""></div>
+                        <div class="project-info">
+                            <h3>Digital Web Service</h3>
+                            <p>Website untuk menyediakan layanan web digital kepada pelanggan.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Font Awesome</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/NaufalNurFauziii/websolution" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                                <a href="https://naufalnurfauziii.github.io/websolution" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-img"><img src="assets/parlacoffe-asset.png" alt=""></div>
+                        <div class="project-info">
+                            <h3>Coffe Shop Website</h3>
+                            <p>Website untuk toko kopi dengan tampilan menarik dan fitur pemesanan online.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Font Awesome</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/NaufalNurFauziii/parlacoffe.github.io" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                                <a href="https://naufalnurfauziii.github.io/parlacoffe.github.io/" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-img"><img src="assets/phinicinema-asset.png" alt=""></div>
+                        <div class="project-info">
+                            <h3>Portofolio</h3>
+                            <p>website Hasil karya fotografi dengan fokus pada visual yang kuat dan storytelling.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Font Awesome</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/NaufalNurFauziii/phinicinemawebsite" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                                <a href="https://naufalnurfauziii.github.io/phinicinemawebsite/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <div class="project-img"><img src="assets/pvn-asset.png" alt=""></div>
+                        <div class="project-info">
+                            <h3>Company Profile Website</h3>
+                            <p>Website profil perusahaan yang menampilkan informasi tentang bisnis, layanan, dan tim.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Font Awesome</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/NaufalNurFauziii/PerdanaVokasiNusantara.github.io" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                                <a href="https://perdanavokasinusantara.com" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 6 -->
+                    <div class="project-card">
+                        <div class="project-img"><img src="assets/ssm-asset.png" alt=""></div>
+                        <div class="project-info">
+                            <h3>Company Profile Website</h3>
+                            <p>Website profil perusahaan yang menampilkan informasi tentang bisnis, layanan, dan tim.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Font Awesome</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/NaufalNurFauziii/SiliwangiSumberMakmur.github.io" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                                <a href="https://naufalnurfauziii.github.io/SiliwangiSumberMakmur.github.io" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <h2 class="section-title fade-up">Hubungi Saya</h2>
+                <div class="contact-container fade-up">
+                    <div class="contact-info">
+                        <h3>Mari Terhubung</h3>
+                        <p>Ada pertanyaan atau ingin berkolaborasi? Kirim pesan langsung atau temukan saya di media sosial.</p>
+                        <div class="social-links">
+                            <a href="https://github.com/NaufalNurFauziii"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/naufal-nur-fauzi/"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.instagram.com/naufalnurf__"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Nama lengkap" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Email aktif" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" rows="4" placeholder="Tulis pesan Anda..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Kirim Pesan</button>
+                            <button type="button" class="btn btn-primary" onclick="window.open('assets/Naufal-Nur-Fauzi-resume.pdf', '_blank')">
+                                <i class="fas fa-file-pdf"></i> Lihat CV
+                            </button>
+                        </form>
+                        <script>
+                        document.getElementById('contactForm').addEventListener('submit', function(e) {
+                            e.preventDefault();
+                            var name = document.getElementById('name').value;
+                            var email = document.getElementById('email').value;
+                            var message = document.getElementById('message').value;
+                            var text =
+                                'Halo, saya ingin menghubungi Anda!%0A' +
+                                'Nama: ' + encodeURIComponent(name) + '%0A' +
+                                'Email: ' + encodeURIComponent(email) + '%0A' +
+                                'Pesan: ' + encodeURIComponent(message);
+                            var waUrl = 'https://wa.me/62895393911716?text=' + text;
+                            window.open(waUrl, '_blank');
+                        });
+                        </script>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/NaufalNurFauziii"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/naufalnurf__"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/naufal-nur-fauzi/"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>© 2025 Naufal Nur Fauzi · Web Developer Portfolio </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
