@@ -1,284 +1,477 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portofolio Naufal Nur Fauzi - Web Developer & Sarjana Komputer dari Bandung, Indonesia">
-    <title>Naufal Nur Fauzi | Portofolio </title>
-    <!-- Google Fonts & Font Awesome -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Naufal Nur Fauzi | IT Support Professional</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/styles.css"/>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">&lt;Naufal Porto/&gt;</div>
-            <div class="menu-icon" id="menuIcon"><i class="fas fa-bars"></i></div>
-            <div class="nav-links" id="navLinks">
-                <a href="#home">Beranda</a>
-                <a href="#about">Tentang</a>
-                <a href="#skills">Keahlian</a>
-                <a href="#projects">Proyek</a>
-                <a href="#contact">Kontak</a>
-            </div>
-            <div class="theme-toggle" id="themeToggle">
-                <i class="fas fa-moon"></i>
-                <span>Mode</span>
-            </div>
+
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">&gt; naufal.nur.fauzi_</div>
+  <ul class="nav-links">
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#experience" class="nav-link">Experience</a></li>
+    <li><a href="#achievements" class="nav-link">Numbers</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <div class="nav-status"><span class="nav-dot"></span>Available</div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-wrap">
+    <div class="reveal-left">
+      <div class="hero-eyebrow">IT Support Professional</div>
+      <h1>Naufal<br/><span class="name-accent">Nur Fauzi</span></h1>
+      <div class="hero-role" id="typed-role"><span class="cursor-blink"></span></div>
+      <p class="hero-desc">2,5+ tahun pengalaman dalam technical support, troubleshooting hardware &amp; software, administrasi database, dan operasional IT — Bandung, Indonesia.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">&#9993; Hubungi Saya</a>
+        <a href="#experience" class="btn btn-outline">&#8594; Lihat Pengalaman</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box" data-tip="Tahun di industri IT">
+          <span class="stat-num counter-animated" data-target="2.5" data-decimal="1">0</span>
+          <div class="stat-label">Tahun Exp</div>
         </div>
-    </nav>
-
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="container hero-content">
-                <div class="hero-text">
-                    <span class="hero-badge"><i class="fas fa-code"></i> IT Support/ IT Operations Professional</span>
-                    <h1>Halo, Saya <span class="highlight">Naufal Nur Fauzi</span></h1>
-                    <div class="typed-text" id="typedOutput"></div>
-                    <p class="hero-desc">Providing technical support, troubleshooting, database management, website administration, and operational IT solutions to improve business efficiency.</p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Hubungi Saya</a>
-                        <a href="#projects" class="btn btn-outline"><i class="fas fa-arrow-down"></i> Lihat Proyek</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="avatar">
-                        <i class="fas fa-code"></i>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about">
-            <div class="container">
-                <h2 class="section-title fade-up">Tentang Saya</h2>
-                <div class="about-container fade-up">
-                    <div class="about-text">
-                        <i class="fas fa-quote-left" style="font-size: 2rem; color: var(--accent); opacity: 0.7;"></i>
-                        <p>IT Support & IT Operations professional with 2.5 years of experience supporting business operations through technical support, database management, website administration, and process improvement initiatives.
-                        Experienced in troubleshooting hardware, software, network connectivity, printers, and operational systems while maintaining smooth day-to-day business operations.
-                        Certified in Google IT Support and Cisco Packet Tracer.
-                        </p>
-                        <div class="info-list">
-                            <div><i class="fas fa-map-marker-alt"></i> Bandung, Indonesia</div>
-                            <div><i class="fas fa-envelope"></i> naufal.nur.fauzii@gmail.com</div>
-                            <div><i class="fas fa-laptop-code"></i> Tersedia untuk kolaborasi</div>
-                        </div>
-                    </div>
-                    <div class="about-text">
-                        <h3>Filosofi </h3>
-                        <p>"Menggabungkan logika, desain, dan kebutuhan pengguna adalah inti dari pekerjaan saya. Saya percaya bahwa kode yang baik bukan hanya efisien, tetapi juga mampu menyelesaikan masalah secara nyata dan berkelanjutan."</p>
-                        <div class="achievement-badge">
-                            <span><i class="fas fa-check"></i> 15+ Proyek Selesai</span>
-                            <span><i class="fas fa-check"></i>10+ Klien Puas</span>
-                            <span><i class="fas fa-check"></i>24/7 Dukungan</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section (Statis HTML/CSS) -->
-        <section id="skills">
-            <div class="container">
-                <h2 class="section-title fade-up">Keahlian Teknis</h2>
-                <div class="skills-grid fade-up">
-                    <div class="skill-card"><i class="fab fa-html5"></i><span>HTML5</span></div>
-                    <div class="skill-card"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
-                    <div class="skill-card"><i class="fab fa-js"></i><span>JavaScript</span></div>
-                    <div class="skill-card"><i class="fab fa-react"></i><span>React</span></div>
-                    <div class="skill-card"><i class="fas fa-wind"></i><span>Tailwind</span></div>
-                    <div class="skill-card"><i class="fab fa-node-js"></i><span>Node.js</span></div>
-                    <div class="skill-card"><i class="fab fa-git-alt"></i><span>Git</span></div>
-                    <div class="skill-card"><i class="fab fa-figma"></i><span>Figma</span></div>
-                    <div class="skill-card"><i class="fas fa-database"></i><span>MySQL</span></div>
-                    <div class="skill-card"><i class="fa-brands fa-laravel"></i><span>Laravel</span></div>
-                    <!-- <div class="skill-card"><i class="fab fa-microchip-ai"></i><span>AI</span></div> -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section (Statis HTML/CSS) -->
-        <section id="projects">
-            <div class="container">
-                <h2 class="section-title fade-up">Portofolio Saya</h2>
-                <div class="projects-grid fade-up">
-                    <!-- Project 1: Portfolio Website Ini -->
-                    <div class="project-card">
-                        <div class="project-img"><img src="assets/portof2.png" alt=""></div>
-                        <div class="project-info">
-                            <h3>Company Profile Website</h3>
-                            <p>Website profil perusahaan yang menampilkan informasi tentang bisnis, layanan, dan tim.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML5</span>
-                                <span class="tech-tag">CSS3</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Font Awesome</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/NaufalNurFauziii/lspetwebsite" target="_blank"><i class="fab fa-github"></i> Repo</a>
-                                <a href="https://lsp-et.com" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 2 -->
-                    <div class="project-card">
-                        <div class="project-img"><img src="assets/websolution-assets.png" alt=""></div>
-                        <div class="project-info">
-                            <h3>Digital Web Service</h3>
-                            <p>Website untuk menyediakan layanan web digital kepada pelanggan.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML5</span>
-                                <span class="tech-tag">CSS3</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Font Awesome</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/NaufalNurFauziii/websolution" target="_blank"><i class="fab fa-github"></i> Repo</a>
-                                <a href="https://naufalnurfauziii.github.io/websolution" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 3 -->
-                    <div class="project-card">
-                        <div class="project-img"><img src="assets/parlacoffe-asset.png" alt=""></div>
-                        <div class="project-info">
-                            <h3>Coffe Shop Website</h3>
-                            <p>Website untuk toko kopi dengan tampilan menarik dan fitur pemesanan online.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML5</span>
-                                <span class="tech-tag">CSS3</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Font Awesome</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/NaufalNurFauziii/parlacoffe.github.io" target="_blank"><i class="fab fa-github"></i> Repo</a>
-                                <a href="https://naufalnurfauziii.github.io/parlacoffe.github.io/" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 4 -->
-                    <div class="project-card">
-                        <div class="project-img"><img src="assets/phinicinema-asset.png" alt=""></div>
-                        <div class="project-info">
-                            <h3>Portofolio</h3>
-                            <p>website Hasil karya fotografi dengan fokus pada visual yang kuat dan storytelling.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML5</span>
-                                <span class="tech-tag">CSS3</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Font Awesome</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/NaufalNurFauziii/phinicinemawebsite" target="_blank"><i class="fab fa-github"></i> Repo</a>
-                                <a href="https://naufalnurfauziii.github.io/phinicinemawebsite/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 5 -->
-                    <div class="project-card">
-                        <div class="project-img"><img src="assets/pvn-asset.png" alt=""></div>
-                        <div class="project-info">
-                            <h3>Company Profile Website</h3>
-                            <p>Website profil perusahaan yang menampilkan informasi tentang bisnis, layanan, dan tim.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML5</span>
-                                <span class="tech-tag">CSS3</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Font Awesome</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/NaufalNurFauziii/PerdanaVokasiNusantara.github.io" target="_blank"><i class="fab fa-github"></i> Repo</a>
-                                <a href="https://perdanavokasinusantara.com" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 6 -->
-                    <div class="project-card">
-                        <div class="project-img"><img src="assets/ssm-asset.png" alt=""></div>
-                        <div class="project-info">
-                            <h3>Company Profile Website</h3>
-                            <p>Website profil perusahaan yang menampilkan informasi tentang bisnis, layanan, dan tim.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML5</span>
-                                <span class="tech-tag">CSS3</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Font Awesome</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/NaufalNurFauziii/SiliwangiSumberMakmur.github.io" target="_blank"><i class="fab fa-github"></i> Repo</a>
-                                <a href="https://naufalnurfauziii.github.io/SiliwangiSumberMakmur.github.io" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact">
-            <div class="container">
-                <h2 class="section-title fade-up">Hubungi Saya</h2>
-                <div class="contact-container fade-up">
-                    <div class="contact-info">
-                        <h3>Mari Terhubung</h3>
-                        <p>Ada pertanyaan atau ingin berkolaborasi? Kirim pesan langsung atau temukan saya di media sosial.</p>
-                        <div class="social-links">
-                            <a href="https://github.com/NaufalNurFauziii"><i class="fab fa-github"></i></a>
-                            <a href="https://www.linkedin.com/in/naufal-nur-fauzi/"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="https://www.instagram.com/naufalnurf__"><i class="fab fa-instagram"></i></a>
-                        </div>
-                    </div>
-                    <div class="contact-form">
-                        <form id="contactForm">
-                            <div class="form-group">
-                                <input type="text" id="name" placeholder="Nama lengkap" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="email" placeholder="Email aktif" required>
-                            </div>
-                            <div class="form-group">
-                                <textarea id="message" rows="4" placeholder="Tulis pesan Anda..."></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Kirim Pesan</button>
-                            <button type="button" class="btn btn-primary" onclick="window.open('assets/Naufal-Nur-Fauzi-CV.pdf', '_blank')">
-                                <i class="fas fa-file-pdf"></i> Lihat CV
-                            </button>
-                        </form>
-                        <script>
-                        document.getElementById('contactForm').addEventListener('submit', function(e) {
-                            e.preventDefault();
-                            var name = document.getElementById('name').value;
-                            var email = document.getElementById('email').value;
-                            var message = document.getElementById('message').value;
-                            var text =
-                                'Halo, saya ingin menghubungi Anda!%0A' +
-                                'Nama: ' + encodeURIComponent(name) + '%0A' +
-                                'Email: ' + encodeURIComponent(email) + '%0A' +
-                                'Pesan: ' + encodeURIComponent(message);
-                            var waUrl = 'https://wa.me/62895393911716?text=' + text;
-                            window.open(waUrl, '_blank');
-                        });
-                        </script>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="social-links">
-            <a href="https://github.com/NaufalNurFauziii"><i class="fab fa-github"></i></a>
-            <a href="https://www.instagram.com/naufalnurf__"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.linkedin.com/in/naufal-nur-fauzi/"><i class="fab fa-linkedin-in"></i></a>
+        <div class="stat-box" data-tip="Perusahaan yang pernah didukung">
+          <span class="stat-num counter-animated" data-target="5">0</span>
+          <div class="stat-label">Perusahaan</div>
         </div>
-        <p>© 2025 Naufal Nur Fauzi · Web Developer Portfolio </p>
-    </footer>
+        <div class="stat-box" data-tip="Peserta sertifikasi dalam database">
+          <span class="stat-num counter-animated" data-target="800" data-suffix="+">0</span>
+          <div class="stat-label">User Supported</div>
+        </div>
+      </div>
+    </div>
 
-    <script src="js/script.js"></script>
+    <!-- TERMINAL -->
+    <div class="terminal reveal-right">
+      <div class="t-bar">
+        <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+        <span class="t-title">bash — naufal@it-support</span>
+      </div>
+      <div class="t-body" id="terminal-body">
+        <div class="t-line"><span class="t-path">~/</span><span class="t-prompt">$</span>&nbsp;<span class="t-cursor"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <p class="section-label">// about me</p>
+        <h2 class="section-title">Tentang Saya</h2>
+        <p>Saya IT Support Professional dengan pengalaman langsung di lapangan — troubleshooting perangkat, mengelola jaringan lokal, hingga administrasi database operasional skala besar.</p>
+        <p>Terbiasa menjadi penghubung antara tim teknis dan non-teknis, memastikan operasional berjalan lancar. Aktif berkontribusi dalam digitalisasi organisasi dari pengelolaan sistem hingga perencanaan roadmap IT.</p>
+        <p>Berangkat dari background S.Kom dengan keahlian pengembangan, saya memilih fokus di IT operations karena dampaknya yang langsung terasa — saat sistem berjalan mulus, produktivitas seluruh tim terangkat.</p>
+        <div class="cert-badges">
+          <span class="badge">&#127942; Google IT Support Professional</span>
+          <span class="badge">&#127758; Cisco Packet Tracer</span>
+          <span class="badge">&#127891; S.Kom — Unjani 2023</span>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="info-row"><span class="info-key">lokasi</span><span class="info-val">Bandung, Jawa Barat</span></div>
+        <div class="info-row"><span class="info-key">email</span><span class="info-val"><a href="mailto:naufal.nur.fauzii@gmail.com">naufal.nur.fauzii@gmail.com</a></span></div>
+        <div class="info-row"><span class="info-key">telepon</span><span class="info-val">+62 895 393 911 716</span></div>
+        <div class="info-row"><span class="info-key">status</span><span class="info-val"><span class="avail-dot"></span>Aktif Bekerja</span></div>
+        <div class="info-row"><span class="info-key">os</span><span class="info-val">Windows 10/11, Server, Ubuntu/Debian</span></div>
+        <div class="info-row"><span class="info-key">spesialisasi</span><span class="info-val">IT Support, Database Admin, IT Ops</span></div>
+        <div class="info-row"><span class="info-key">linkedin</span><span class="info-val"><a href="https://linkedin.com/in/naufal-nur-fauzi" target="_blank">naufal-nur-fauzi</a></span></div>
+        <div class="info-row"><span class="info-key">github</span><span class="info-val"><a href="https://github.com/NaufalNurFauziii" target="_blank">NaufalNurFauziii</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <p class="section-label">// technical skills</p>
+    <h2 class="section-title">Kemampuan Teknis</h2>
+    <div class="skills-tabs">
+      <button class="tab-btn active" data-panel="s-support">IT Support</button>
+      <button class="tab-btn" data-panel="s-network">Networking</button>
+      <button class="tab-btn" data-panel="s-os">OS & Server</button>
+      <button class="tab-btn" data-panel="s-data">Database & Data</button>
+      <button class="tab-btn" data-panel="s-web">Web & Infra</button>
+      <button class="tab-btn" data-panel="s-dev">Dev Tools</button>
+    </div>
+
+    <div class="skills-panel active" id="s-support">
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Hardware Troubleshooting</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="90"></div></div><div class="skill-sub">Laptop, PC, Printer, Peripheral</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Software Support</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="88"></div></div><div class="skill-sub">OS repair, driver, app config</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">User Support (SPOC)</span><span class="skill-pct">92%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="92"></div></div><div class="skill-sub">Single Point of Contact, Helpdesk</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">IT Documentation & SOP</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">Workflow, template, arsip digital</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Remote Support</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div><div class="skill-sub">Remote desktop, TeamViewer, AnyDesk</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Asset Management</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="82"></div></div><div class="skill-sub">Inventarisasi, maintenance schedule</div></div>
+    </div>
+
+    <div class="skills-panel" id="s-network">
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">TCP/IP & Subnetting</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="82"></div></div><div class="skill-sub">IPv4, CIDR, static/DHCP</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">LAN/WAN Setup</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div><div class="skill-sub">Switch, router, cabling, access point</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Network Troubleshooting</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">Ping, tracert, netstat, diagnostic</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Cisco Packet Tracer</span><span class="skill-pct">72%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="72"></div></div><div class="skill-sub">Simulasi topologi jaringan</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">DNS & Email Server</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="78"></div></div><div class="skill-sub">MX records, DNS propagation, cPanel</div></div>
+    </div>
+
+    <div class="skills-panel" id="s-os">
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Windows 10/11</span><span class="skill-pct">92%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="92"></div></div><div class="skill-sub">Admin, troubleshooting, group policy</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Windows Server</span><span class="skill-pct">72%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="72"></div></div><div class="skill-sub">Instalasi, konfigurasi dasar</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Linux Ubuntu/Debian</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="75"></div></div><div class="skill-sub">CLI, bash, server management</div></div>
+    </div>
+
+    <div class="skills-panel" id="s-data">
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">MySQL</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div><div class="skill-sub">Query, admin, backup, restore</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Microsoft Excel Advanced</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="88"></div></div><div class="skill-sub">Macro, pivot, otomasi laporan</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Data Administration</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">Konsistensi, akurasi, ketersediaan data</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Document Management</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="90"></div></div><div class="skill-sub">Sistem arsip, pelaporan, invoicing</div></div>
+    </div>
+
+    <div class="skills-panel" id="s-web">
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Hosting Management</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">cPanel, deployment, maintenance</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Domain & DNS</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="82"></div></div><div class="skill-sub">A record, CNAME, MX, TTL</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Email Server (Corporate)</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="78"></div></div><div class="skill-sub">Setup, konfigurasi, troubleshooting</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">SEO & Google Search Console</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="75"></div></div><div class="skill-sub">Indexing, meta tag, kecepatan loading</div></div>
+    </div>
+
+    <div class="skills-panel" id="s-dev">
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Git / GitHub</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="78"></div></div><div class="skill-sub">Version control, repo management</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">PHP / Laravel</span><span class="skill-pct">65%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="65"></div></div><div class="skill-sub">MVC, Eloquent, Blade</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">HTML / CSS / JS</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div><div class="skill-sub">Responsive, vanilla JS</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Google Workspace</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">Docs, Sheets, Admin Console</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <p class="section-label">// work experience</p>
+    <h2 class="section-title">Pengalaman Kerja</h2>
+    <div class="exp-layout">
+      <div class="exp-sidebar">
+        <div class="exp-tab active" data-exp="e1">
+          <div class="exp-tab-co">LSP Energi Terbarukan</div>
+          <div class="exp-tab-period">Jan 2026 – Sekarang</div>
+        </div>
+        <div class="exp-tab" data-exp="e2">
+          <div class="exp-tab-co">Siliwangi Sumber Makmur</div>
+          <div class="exp-tab-period">Nov 2024 – Agu 2025</div>
+        </div>
+        <div class="exp-tab" data-exp="e3">
+          <div class="exp-tab-co">Perdana Vokasi Nusantara</div>
+          <div class="exp-tab-period">Agu – Nov 2024</div>
+        </div>
+        <div class="exp-tab" data-exp="e4">
+          <div class="exp-tab-co">Freelance IT Solutions</div>
+          <div class="exp-tab-period">Des 2023 – Sekarang</div>
+        </div>
+        <div class="exp-tab" data-exp="e5">
+          <div class="exp-tab-co">Inovindo Digital Media</div>
+          <div class="exp-tab-period">Agu – Nov 2022</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="exp-content active" id="e1">
+          <div class="exp-company">PT. LSP Energi Terbarukan</div>
+          <div class="exp-role">IT Officer</div>
+          <span class="exp-period-badge">Jan 2026 – Present &#9679; Cimahi, Jawa Barat</span>
+          <ul class="exp-list">
+            <li>Dukungan teknis on-site untuk perangkat laptop, printer, jaringan, dan sistem operasional selama kegiatan sertifikasi</li>
+            <li>Mengelola database operasional: 70+ asesor, 800+ peserta, 60+ skema kompetensi — memastikan akurasi dan ketersediaan data</li>
+            <li>Mengembangkan template dan workflow dokumen operasional untuk mengurangi kesalahan input dan meningkatkan efisiensi administrasi</li>
+            <li>Mengembangkan dan mengelola website company profile sebagai bagian dari transformasi digital</li>
+            <li>Kolaborasi dengan manajemen untuk roadmap digitalisasi: pendaftaran online, manajemen jadwal, pembayaran, sertifikat digital, LMS</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">IT Support</span><span class="exp-tag">Database Admin</span><span class="exp-tag">Network</span><span class="exp-tag">IT Roadmap</span><span class="exp-tag">Web Mgmt</span></div>
+        </div>
+
+        <div class="exp-content" id="e2">
+          <div class="exp-company">PT. Siliwangi Sumber Makmur</div>
+          <div class="exp-role">Admin Teknik</div>
+          <span class="exp-period-badge">Nov 2024 – Agu 2025 &#9679; Blitar, Jawa Timur</span>
+          <ul class="exp-list">
+            <li>Instalasi, konfigurasi, dan maintenance jaringan di lokasi proyek untuk memastikan konektivitas tim lapangan</li>
+            <li>Troubleshooting dan pemeliharaan komputer serta printer untuk meminimalkan downtime operasional</li>
+            <li>Mengembangkan sistem otomasi berbasis Microsoft Excel untuk pengolahan data proyek dan pelaporan biaya</li>
+            <li>Mengelola 50+ laporan proyek, invoice, dan dokumentasi bulanan untuk 2 perusahaan dengan sistem pengarsipan terstruktur</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">Network Setup</span><span class="exp-tag">Hardware Support</span><span class="exp-tag">Excel Automation</span><span class="exp-tag">Document Mgmt</span></div>
+        </div>
+
+        <div class="exp-content" id="e3">
+          <div class="exp-company">PT. Perdana Vokasi Nusantara</div>
+          <div class="exp-role">IT Support & Web Developer</div>
+          <span class="exp-period-badge">Agu 2024 – Nov 2024 &#9679; Cimahi, Jawa Barat</span>
+          <ul class="exp-list">
+            <li>Single Point of Contact (SPOC) untuk seluruh kebutuhan IT kantor — troubleshooting hardware, software, jaringan, printer</li>
+            <li>Mengembangkan dan memelihara website perusahaan untuk meningkatkan visibilitas organisasi</li>
+            <li>Mendukung pengelolaan dokumentasi 60+ skema sertifikasi profesional bersama 10+ mitra institusi</li>
+            <li>Instalasi, konfigurasi, dan pemeliharaan perangkat kerja untuk operasional kantor tanpa gangguan</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">IT Support (SPOC)</span><span class="exp-tag">User Support</span><span class="exp-tag">Web Maintenance</span><span class="exp-tag">Documentation</span></div>
+        </div>
+
+        <div class="exp-content" id="e4">
+          <div class="exp-company">Freelance IT Solutions</div>
+          <div class="exp-role">IT Solutions Specialist</div>
+          <span class="exp-period-badge">Des 2023 – Present &#9679; Bandung, Jawa Barat</span>
+          <ul class="exp-list">
+            <li>Solusi digital dan dukungan teknis kepada UMKM: implementasi website, hosting, domain management, maintenance sistem</li>
+            <li>Konfigurasi, deployment, troubleshooting, dan maintenance hosting, email perusahaan, DNS, dan performa website</li>
+            <li>Optimasi SEO: meta tag, kecepatan loading, indexing via Google Search Console untuk meningkatkan visibilitas organik</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">Hosting</span><span class="exp-tag">Domain & DNS</span><span class="exp-tag">Email Server</span><span class="exp-tag">SEO</span><span class="exp-tag">Web Maintenance</span></div>
+        </div>
+
+        <div class="exp-content" id="e5">
+          <div class="exp-company">PT. Inovindo Digital Media</div>
+          <div class="exp-role">Internship — Web Developer</div>
+          <span class="exp-period-badge">Agu – Nov 2022 &#9679; Bandung, Indonesia</span>
+          <ul class="exp-list">
+            <li>Membangun platform e-commerce dropshipping menggunakan Laravel — UI/UX, backend logic, integrasi database</li>
+            <li>Kolaborasi dalam siklus pengembangan tim: testing, code review, revisi iteratif</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">Laravel</span><span class="exp-tag">MySQL</span><span class="exp-tag">HTML/CSS/JS</span><span class="exp-tag">Git</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" style="background:var(--surface)">
+  <div class="section-inner">
+    <p class="section-label">// by the numbers</p>
+    <h2 class="section-title">Pencapaian Terukur</h2>
+    <div class="ach-grid">
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="800" data-suffix="+">0</span><div class="ach-desc">Peserta sertifikasi dalam database operasional</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="70" data-suffix="+">0</span><div class="ach-desc">Asesor aktif yang didukung teknis &amp; administratif</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="60" data-suffix="+">0</span><div class="ach-desc">Skema kompetensi yang dikelola dokumentasinya</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="50" data-suffix="+">0</span><div class="ach-desc">Laporan proyek &amp; invoice bulanan untuk 2 perusahaan</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="10" data-suffix="+">0</span><div class="ach-desc">Mitra institusi &amp; industri yang dokumentasinya disupport</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="100" data-suffix="+">0</span><div class="ach-desc">Relawan dikoordinasikan di Akar Muda Indonesia</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-inner">
+      <p class="section-label">// get in touch</p>
+      <h2 class="section-title">Mari Terhubung</h2>
+      <p class="contact-sub">Tertarik kolaborasi atau punya kebutuhan IT? Jangan ragu menghubungi saya.</p>
+      <div class="contact-grid reveal">
+        <a href="mailto:naufal.nur.fauzii@gmail.com" class="contact-card">
+          <div class="contact-icon">&#9993;</div>
+          <div><div class="contact-label">Email</div><div class="contact-val">naufal.nur.fauzii@gmail.com</div></div>
+        </a>
+        <a href="https://linkedin.com/in/naufal-nur-fauzi" target="_blank" class="contact-card">
+          <div class="contact-icon">in</div>
+          <div><div class="contact-label">LinkedIn</div><div class="contact-val">naufal-nur-fauzi</div></div>
+        </a>
+        <a href="tel:+62895393911716" class="contact-card">
+          <div class="contact-icon">&#9743;</div>
+          <div><div class="contact-label">WhatsApp</div><div class="contact-val">+62 895 393 911 716</div></div>
+        </a>
+        <a href="https://github.com/NaufalNurFauziii" target="_blank" class="contact-card">
+          <div class="contact-icon">&#11835;</div>
+          <div><div class="contact-label">GitHub</div><div class="contact-val">NaufalNurFauziii</div></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>&#169; 2026 Naufal Nur Fauzi &nbsp;&#183;&nbsp; IT Support Professional &nbsp;&#183;&nbsp; Bandung, Indonesia</footer>
+
+<script>
+// ── PARTICLES ──
+(function(){
+  const c=document.getElementById('particles-canvas');
+  const ctx=c.getContext('2d');
+  let W,H,pts=[];
+  function resize(){W=c.width=innerWidth;H=c.height=innerHeight;init()}
+  function init(){pts=[];for(let i=0;i<60;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.5+.5})}
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    pts.forEach(p=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;
+      if(p.y<0||p.y>H)p.vy*=-1;
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle='rgba(0,150,200,.35)';ctx.fill();
+    });
+    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+      const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.sqrt(dx*dx+dy*dy);
+      if(d<120){ctx.beginPath();ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y);ctx.strokeStyle=`rgba(0,150,200,${.15*(1-d/120)})`;ctx.lineWidth=.5;ctx.stroke()}
+    }
+    requestAnimationFrame(draw);
+  }
+  window.addEventListener('resize',resize);
+  resize();draw();
+})();
+
+// ── TYPING HERO ──
+(function(){
+  const roles=['IT Support Officer','IT Operations Specialist','Database Administrator','Network Technician','IT Solutions Specialist'];
+  const el=document.getElementById('typed-role');
+  let ri=0,ci=0,del=false,wait=0;
+  function tick(){
+    if(wait>0){wait--;setTimeout(tick,80);return}
+    const role=roles[ri];
+    if(!del){
+      el.innerHTML=role.slice(0,ci+1)+'<span class="cursor-blink"></span>';
+      ci++;
+      if(ci===role.length){del=true;wait=28;}
+      setTimeout(tick,90);
+    } else {
+      el.innerHTML=role.slice(0,ci-1)+'<span class="cursor-blink"></span>';
+      ci--;
+      if(ci===0){del=false;ri=(ri+1)%roles.length;wait=8;}
+      setTimeout(tick,45);
+    }
+  }
+  tick();
+})();
+
+// ── TERMINAL TYPEWRITER ──
+(function(){
+  const body=document.getElementById('terminal-body');
+  const lines=[
+    {type:'cmd',path:'~/',cmd:'whoami'},
+    {type:'out',text:'<span class="val">naufal</span> — IT Support Professional @ LSP Energi Terbarukan'},
+    {type:'cmd',path:'~/',cmd:'cat status.json'},
+    {type:'out',text:'{ <span class="val">"available"</span>: true, <span class="ok">"uptime"</span>: "2.5yr", <span class="val">"location"</span>: "Bandung" }'},
+    {type:'cmd',path:'~/',cmd:'ping -c 3 skills'},
+    {type:'out',text:'<span class="ok">64 bytes</span>: Hardware, Networking, OS Admin — <span class="val">3/3 packets received</span>'},
+    {type:'out',text:'<span class="ok">64 bytes</span>: Database, IT Ops, Web Infra — <span class="val">3/3 packets received</span>'},
+    {type:'cmd',path:'~/',cmd:'cat certs.txt'},
+    {type:'out',text:'<span class="ok">✓</span> Google IT Support Professional Certificate\n<span class="ok">✓</span> Cisco Packet Tracer'},
+    {type:'cmd',path:'~/',cmd:'./connect --mode=hire'},
+    {type:'out',text:'<span class="ok">Connection established.</span> Ready to collaborate!'},
+    {type:'idle'},
+  ];
+  let li=0,ci=0,phase='cmd';
+  function nextLine(){
+    if(li>=lines.length)return;
+    const line=lines[li];
+    if(line.type==='idle'){body.innerHTML+=`<div class="t-line"><span class="t-path">~/</span><span class="t-prompt">$</span>&nbsp;<span class="t-cursor"></span></div>`;return}
+    if(line.type==='out'){
+      const d=document.createElement('div');d.className='t-out';d.innerHTML=line.text.replace(/\n/g,'<br>');body.appendChild(d);li++;setTimeout(nextLine,400);return;
+    }
+    if(line.type==='cmd'){
+      const row=document.createElement('div');row.className='t-line';
+      row.innerHTML=`<span class="t-path">${line.path}</span><span class="t-prompt">$</span>&nbsp;<span class="t-cmd" id="tc-${li}"></span><span class="t-cursor" id="tcur-${li}"></span>`;
+      body.appendChild(row);
+      let cIdx=0;
+      const cmdEl=document.getElementById(`tc-${li}`);
+      const interval=setInterval(()=>{
+        if(cIdx<line.cmd.length){cmdEl.textContent+=line.cmd[cIdx++];}
+        else{
+          clearInterval(interval);
+          const cur=document.getElementById(`tcur-${li}`);if(cur)cur.remove();
+          li++;setTimeout(nextLine,200);
+        }
+      },60);
+    }
+  }
+  setTimeout(nextLine,800);
+})();
+
+// ── SCROLL REVEAL ──
+(function(){
+  const obs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+  },{threshold:.1});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+})();
+
+// ── SKILL BARS ──
+(function(){
+  const obs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.querySelectorAll('.skill-bar').forEach(b=>{b.style.width=b.dataset.w+'%'});
+      }
+    });
+  },{threshold:.2});
+  document.querySelectorAll('.skills-panel').forEach(p=>obs.observe(p));
+})();
+
+// ── SKILLS TABS ──
+document.querySelectorAll('.tab-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.skills-panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    const panel=document.getElementById(btn.dataset.panel);
+    panel.classList.add('active');
+    setTimeout(()=>{
+      panel.querySelectorAll('.skill-bar').forEach(b=>{b.style.width='0';void b.offsetWidth;b.style.width=b.dataset.w+'%'});
+    },50);
+  });
+});
+
+// ── EXP TABS ──
+document.querySelectorAll('.exp-tab').forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    document.querySelectorAll('.exp-tab').forEach(t=>t.classList.remove('active'));
+    document.querySelectorAll('.exp-content').forEach(c=>c.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.exp).classList.add('active');
+  });
+});
+
+// ── COUNTER ──
+(function(){
+  const obs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting)return;
+      const el=e.target;
+      const target=parseFloat(el.dataset.target);
+      const dec=parseInt(el.dataset.decimal||0);
+      const suf=el.dataset.suffix||'';
+      let start=0;const dur=1400;const startTime=performance.now();
+      function step(now){
+        const t=Math.min((now-startTime)/dur,1);
+        const val=target*t;
+        el.textContent=(dec?val.toFixed(dec):Math.floor(val))+suf;
+        if(t<1)requestAnimationFrame(step);
+        else el.textContent=(dec?target.toFixed(dec):target)+suf;
+      }
+      requestAnimationFrame(step);
+      obs.unobserve(el);
+    });
+  },{threshold:.3});
+  document.querySelectorAll('.counter-animated').forEach(el=>obs.observe(el));
+})();
+
+// ── ACTIVE NAV on scroll ──
+(function(){
+  const secs=document.querySelectorAll('section[id]');
+  const links=document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll',()=>{
+    let cur='';
+    secs.forEach(s=>{if(scrollY>=s.offsetTop-80)cur=s.id});
+    links.forEach(l=>{l.classList.toggle('active',l.getAttribute('href')==='#'+cur)});
+  });
+})();
+</script>
 </body>
 </html>
