@@ -11,49 +11,44 @@
 
 <canvas id="particles-canvas"></canvas>
 
-<!-- NAV -->
 <nav id="navbar">
   <div class="nav-logo">&gt; naufal.nur.fauzi_</div>
   <ul class="nav-links">
-    <li><a href="#home" class="nav-link active">Home</a></li>
-    <li><a href="#about" class="nav-link">About</a></li>
-    <li><a href="#skills" class="nav-link">Skills</a></li>
-    <li><a href="#experience" class="nav-link">Experience</a></li>
-    <li><a href="#achievements" class="nav-link">Numbers</a></li>
-    <li><a href="#contact" class="nav-link">Contact</a></li>
+    <li><a href="#home" class="nav-link active" data-id="Home" data-en="Home">Home</a></li>
+    <li><a href="#about" class="nav-link" data-id="Tentang Saya" data-en="About">Tentang Saya</a></li>
+    <li><a href="#skills" class="nav-link" data-id="Skills" data-en="Skills">Skills</a></li>
+    <li><a href="#experience" class="nav-link" data-id="Pengalaman" data-en="Experience">Pengalaman</a></li>
+    <li><a href="#certifications" class="nav-link" data-id="Sertifikasi" data-en="Certifications">Sertifikasi</a></li>
+    <li><a href="#achievements" class="nav-link" data-id="Numbers" data-en="Numbers">Numbers</a></li>
+    <li><a href="#contact" class="nav-link" data-id="Kontak" data-en="Contact">Kontak</a></li>
   </ul>
-  <div class="nav-status"><span class="nav-dot"></span>Available</div>
+  <div style="display:flex;align-items:center">
+    <div class="nav-status"><span class="nav-dot"></span><span data-id="Available" data-en="Available">Available</span></div>
+    <div class="lang-switch" id="lang-switch">
+      <span class="lang-opt active" data-lang="id">ID</span>
+      <span class="lang-opt" data-lang="en">EN</span>
+    </div>
+  </div>
 </nav>
 
 <!-- HERO -->
 <section id="home">
   <div class="hero-wrap">
     <div class="reveal-left">
-      <div class="hero-eyebrow">IT Support Professional</div>
+      <div class="hero-eyebrow" data-id="IT Support Professional" data-en="IT Support Professional">IT Support Professional</div>
       <h1>Naufal<br/><span class="name-accent">Nur Fauzi</span></h1>
       <div class="hero-role" id="typed-role"><span class="cursor-blink"></span></div>
-      <p class="hero-desc">2,5+ tahun pengalaman dalam technical support, troubleshooting hardware &amp; software, administrasi database, dan operasional IT — Bandung, Indonesia.</p>
+      <p class="hero-desc" data-id="2,5+ tahun pengalaman dalam technical support, troubleshooting hardware &amp; software, administrasi database, dan operasional IT untuk 800+ pengguna — Bandung, Indonesia." data-en="2.5+ years of experience in technical support, hardware &amp; software troubleshooting, database administration, and IT operations supporting 800+ users — Bandung, Indonesia.">2,5+ tahun pengalaman dalam technical support, troubleshooting hardware &amp; software, administrasi database, dan operasional IT untuk 800+ pengguna — Bandung, Indonesia.</p>
       <div class="hero-btns">
-        <a href="#contact" class="btn btn-primary">&#9993; Hubungi Saya</a>
-        <a href="#experience" class="btn btn-outline">&#8594; Lihat Pengalaman</a>
+        <a href="#contact" class="btn btn-primary"><span data-id="&#9993; Hubungi Saya" data-en="&#9993; Contact Me">&#9993; Hubungi Saya</span></a>
+        <a href="#experience" class="btn btn-outline"><span data-id="&#8594; Lihat Pengalaman" data-en="&#8594; View Experience">&#8594; Lihat Pengalaman</span></a>
       </div>
       <div class="hero-stats">
-        <div class="stat-box" data-tip="Tahun di industri IT">
-          <span class="stat-num counter-animated" data-target="2.5" data-decimal="1">0</span>
-          <div class="stat-label">Tahun Exp</div>
-        </div>
-        <div class="stat-box" data-tip="Perusahaan yang pernah didukung">
-          <span class="stat-num counter-animated" data-target="5">0</span>
-          <div class="stat-label">Perusahaan</div>
-        </div>
-        <div class="stat-box" data-tip="Peserta sertifikasi dalam database">
-          <span class="stat-num counter-animated" data-target="800" data-suffix="+">0</span>
-          <div class="stat-label">User Supported</div>
-        </div>
+        <div class="stat-box"><span class="stat-num counter-animated" data-target="2.5" data-decimal="1">0</span><div class="stat-label" data-id="Tahun Exp" data-en="Years Exp">Tahun Exp</div></div>
+        <div class="stat-box"><span class="stat-num counter-animated" data-target="5">0</span><div class="stat-label" data-id="Perusahaan" data-en="Companies">Perusahaan</div></div>
+        <div class="stat-box"><span class="stat-num counter-animated" data-target="800" data-suffix="+">0</span><div class="stat-label" data-id="User Supported" data-en="User Supported">User Supported</div></div>
       </div>
     </div>
-
-    <!-- TERMINAL -->
     <div class="terminal reveal-right">
       <div class="t-bar">
         <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
@@ -71,24 +66,25 @@
   <div class="section-inner">
     <div class="about-grid">
       <div class="reveal-left">
-        <p class="section-label">// about me</p>
-        <h2 class="section-title">Tentang Saya</h2>
-        <p>Saya IT Support Professional dengan pengalaman langsung di lapangan — troubleshooting perangkat, mengelola jaringan lokal, hingga administrasi database operasional skala besar.</p>
-        <p>Terbiasa menjadi penghubung antara tim teknis dan non-teknis, memastikan operasional berjalan lancar. Aktif berkontribusi dalam digitalisasi organisasi dari pengelolaan sistem hingga perencanaan roadmap IT.</p>
-        <p>Berangkat dari background S.Kom dengan keahlian pengembangan, saya memilih fokus di IT operations karena dampaknya yang langsung terasa — saat sistem berjalan mulus, produktivitas seluruh tim terangkat.</p>
+        <p class="section-label" data-id="// about me" data-en="// about me">// about me</p>
+        <h2 class="section-title" data-id="Tentang Saya" data-en="About Me">Tentang Saya</h2>
+        <p data-id="Saya IT Support Professional dengan pengalaman langsung di lapangan — troubleshooting perangkat, mengelola jaringan lokal, hingga administrasi database operasional skala besar untuk 800+ pengguna." data-en="I'm an IT Support Professional with hands-on field experience — device troubleshooting, managing local networks, and administering large-scale operational databases for 800+ users.">Saya IT Support Professional dengan pengalaman langsung di lapangan — troubleshooting perangkat, mengelola jaringan lokal, hingga administrasi database operasional skala besar untuk 800+ pengguna.</p>
+        <p data-id="Terbiasa menjadi penghubung antara tim teknis dan non-teknis, memastikan operasional berjalan lancar. Aktif berkontribusi dalam digitalisasi organisasi dari pengelolaan sistem hingga perencanaan roadmap IT." data-en="Experienced in bridging technical and non-technical teams, ensuring smooth operations. Actively contributing to organizational digitalization — from system management to IT roadmap planning.">Terbiasa menjadi penghubung antara tim teknis dan non-teknis, memastikan operasional berjalan lancar. Aktif berkontribusi dalam digitalisasi organisasi dari pengelolaan sistem hingga perencanaan roadmap IT.</p>
+        <p data-id="Berangkat dari background S.Kom, saya memilih fokus di IT operations karena dampaknya yang langsung terasa — saat sistem berjalan mulus, produktivitas seluruh tim terangkat." data-en="Coming from a Computer Engineering background, I chose to focus on IT operations because of its direct impact — when systems run smoothly, the whole team's productivity rises.">Berangkat dari background S.Kom, saya memilih fokus di IT operations karena dampaknya yang langsung terasa — saat sistem berjalan mulus, produktivitas seluruh tim terangkat.</p>
         <div class="cert-badges">
-          <span class="badge">&#127942; Google IT Support Fundamental</span>
-          <span class="badge">&#127758; Cisco Packet Tracer</span>
-          <span class="badge">&#127891; S.Kom — Unjani 2023</span>
+          <span class="badge" data-id="&#127942; Google IT Support Professional" data-en="&#127942; Google IT Support Professional">&#127942; Google IT Support Professional</span>
+          <span class="badge" data-id="&#128187; Linux &amp; SQL Certified" data-en="&#128187; Linux &amp; SQL Certified">&#128187; Linux &amp; SQL Certified</span>
+          <span class="badge" data-id="&#127758; Cisco Packet Tracer" data-en="&#127758; Cisco Packet Tracer">&#127758; Cisco Packet Tracer</span>
+          <span class="badge" data-id="&#127891; S.Kom — Unjani 2023" data-en="&#127891; B.Eng — Unjani 2023">&#127891; S.Kom — Unjani 2023</span>
         </div>
       </div>
       <div class="reveal-right">
-        <div class="info-row"><span class="info-key">lokasi</span><span class="info-val">Bandung, Jawa Barat</span></div>
+        <div class="info-row"><span class="info-key" data-id="lokasi" data-en="location">lokasi</span><span class="info-val" data-id="Bandung, Jawa Barat" data-en="Bandung, West Java">Bandung, Jawa Barat</span></div>
         <div class="info-row"><span class="info-key">email</span><span class="info-val"><a href="mailto:naufal.nur.fauzii@gmail.com">naufal.nur.fauzii@gmail.com</a></span></div>
-        <div class="info-row"><span class="info-key">telepon</span><span class="info-val">+62 895 393 911 716</span></div>
-        <div class="info-row"><span class="info-key">status</span><span class="info-val"><span class="avail-dot"></span>Aktif Bekerja</span></div>
+        <div class="info-row"><span class="info-key" data-id="telepon" data-en="phone">telepon</span><span class="info-val">+62 895 393 911 716</span></div>
+        <div class="info-row"><span class="info-key" data-id="status" data-en="status">status</span><span class="info-val"><span class="avail-dot"></span><span data-id="Aktif Bekerja" data-en="Currently Employed">Aktif Bekerja</span></span></div>
         <div class="info-row"><span class="info-key">os</span><span class="info-val">Windows 10/11, Server, Ubuntu/Debian</span></div>
-        <div class="info-row"><span class="info-key">spesialisasi</span><span class="info-val">IT Support, Database Admin, IT Ops</span></div>
+        <div class="info-row"><span class="info-key" data-id="spesialisasi" data-en="specialty">spesialisasi</span><span class="info-val" data-id="IT Support, Database Admin, IT Ops" data-en="IT Support, Database Admin, IT Ops">IT Support, Database Admin, IT Ops</span></div>
         <div class="info-row"><span class="info-key">linkedin</span><span class="info-val"><a href="https://linkedin.com/in/naufal-nur-fauzi" target="_blank">naufal-nur-fauzi</a></span></div>
         <div class="info-row"><span class="info-key">github</span><span class="info-val"><a href="https://github.com/NaufalNurFauziii" target="_blank">NaufalNurFauziii</a></span></div>
       </div>
@@ -99,17 +95,16 @@
 <!-- SKILLS -->
 <section id="skills">
   <div class="section-inner">
-    <p class="section-label">// technical skills</p>
-    <h2 class="section-title">Kemampuan Teknis</h2>
+    <p class="section-label" data-id="// technical skills" data-en="// technical skills">// technical skills</p>
+    <h2 class="section-title" data-id="Kemampuan Teknis" data-en="Technical Skills">Kemampuan Teknis</h2>
     <div class="skills-tabs">
-      <button class="tab-btn active" data-panel="s-support">IT Support</button>
-      <button class="tab-btn" data-panel="s-network">Networking</button>
-      <button class="tab-btn" data-panel="s-os">OS & Server</button>
-      <button class="tab-btn" data-panel="s-data">Database & Data</button>
-      <button class="tab-btn" data-panel="s-web">Web & Infra</button>
-      <button class="tab-btn" data-panel="s-dev">Dev Tools</button>
+      <button class="tab-btn active" data-panel="s-support" data-id="IT Support" data-en="IT Support">IT Support</button>
+      <button class="tab-btn" data-panel="s-network" data-id="Networking" data-en="Networking">Networking</button>
+      <button class="tab-btn" data-panel="s-os" data-id="OS & Server" data-en="OS & Server">OS & Server</button>
+      <button class="tab-btn" data-panel="s-data" data-id="Database & Data" data-en="Database & Data">Database & Data</button>
+      <button class="tab-btn" data-panel="s-web" data-id="Web & Infra" data-en="Web & Infra">System & Infra</button>
+      <button class="tab-btn" data-panel="s-dev" data-id="Dev Tools" data-en="Dev Tools">Additional Tech. Skills</button>
     </div>
-
     <div class="skills-panel active" id="s-support">
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Hardware Troubleshooting</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="90"></div></div><div class="skill-sub">Laptop, PC, Printer, Peripheral</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Software Support</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="88"></div></div><div class="skill-sub">OS repair, driver, app config</div></div>
@@ -118,7 +113,6 @@
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Remote Support</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div><div class="skill-sub">Remote desktop, TeamViewer, AnyDesk</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Asset Management</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="82"></div></div><div class="skill-sub">Inventarisasi, maintenance schedule</div></div>
     </div>
-
     <div class="skills-panel" id="s-network">
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">TCP/IP & Subnetting</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="82"></div></div><div class="skill-sub">IPv4, CIDR, static/DHCP</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">LAN/WAN Setup</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div><div class="skill-sub">Switch, router, cabling, access point</div></div>
@@ -126,27 +120,26 @@
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Cisco Packet Tracer</span><span class="skill-pct">72%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="72"></div></div><div class="skill-sub">Simulasi topologi jaringan</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">DNS & Email Server</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="78"></div></div><div class="skill-sub">MX records, DNS propagation, cPanel</div></div>
     </div>
-
     <div class="skills-panel" id="s-os">
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Windows 10/11</span><span class="skill-pct">92%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="92"></div></div><div class="skill-sub">Admin, troubleshooting, group policy</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Windows Server</span><span class="skill-pct">72%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="72"></div></div><div class="skill-sub">Instalasi, konfigurasi dasar</div></div>
-      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Linux Ubuntu/Debian</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="75"></div></div><div class="skill-sub">CLI, bash, server management</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Linux Ubuntu/Debian/CentOS</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="78"></div></div><div class="skill-sub">CLI, bash, file permission, user mgmt</div></div>
     </div>
-
     <div class="skills-panel" id="s-data">
-      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">MySQL</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div><div class="skill-sub">Query, admin, backup, restore</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">SQL / MySQL</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="82"></div></div><div class="skill-sub">Query, admin, backup, restore</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Microsoft Excel Advanced</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="88"></div></div><div class="skill-sub">Macro, pivot, otomasi laporan</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Data Administration</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">Konsistensi, akurasi, ketersediaan data</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Document Management</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="90"></div></div><div class="skill-sub">Sistem arsip, pelaporan, invoicing</div></div>
     </div>
-
     <div class="skills-panel" id="s-web">
-      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Hosting Management</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">cPanel, deployment, maintenance</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Hosting Management</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="85"></div></div><div class="skill-sub">cPanel, deployment, maintenance, SSL</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Domain & DNS</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="82"></div></div><div class="skill-sub">A record, CNAME, MX, TTL</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Email Server (Corporate)</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="78"></div></div><div class="skill-sub">Setup, konfigurasi, troubleshooting</div></div>
-      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">SEO & Google Search Console</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="75"></div></div><div class="skill-sub">Indexing, meta tag, kecepatan loading</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">User Management</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="75"></div></div><div class="skill-sub">useradd, usermod, group policy, akses pengguna</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">File Permissions</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="75"></div></div><div class="skill-sub">chmod, chown, ownership & access control</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Linux CLI</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="75"></div></div><div class="skill-sub">bash, navigasi sistem, automation scripts</div></div>
+      <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">System Maintenance</span><span class="skill-pct">83%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="83"></div></div><div class="skill-sub">Monitoring, uptime, performance</div></div>
     </div>
-
     <div class="skills-panel" id="s-dev">
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">Git / GitHub</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="78"></div></div><div class="skill-sub">Version control, repo management</div></div>
       <div class="skill-item reveal"><div class="skill-header"><span class="skill-name">PHP / Laravel</span><span class="skill-pct">65%</span></div><div class="skill-bar-bg"><div class="skill-bar" data-w="65"></div></div><div class="skill-sub">MVC, Eloquent, Blade</div></div>
@@ -159,92 +152,72 @@
 <!-- EXPERIENCE -->
 <section id="experience">
   <div class="section-inner">
-    <p class="section-label">// work experience</p>
-    <h2 class="section-title">Pengalaman Kerja</h2>
+    <p class="section-label" data-id="// work experience" data-en="// work experience">// work experience</p>
+    <h2 class="section-title" data-id="Pengalaman Kerja" data-en="Work Experience">Pengalaman Kerja</h2>
     <div class="exp-layout">
       <div class="exp-sidebar">
-        <div class="exp-tab active" data-exp="e1">
-          <div class="exp-tab-co">LSP Energi Terbarukan</div>
-          <div class="exp-tab-period">Jan 2026 – Sekarang</div>
-        </div>
-        <div class="exp-tab" data-exp="e2">
-          <div class="exp-tab-co">Siliwangi Sumber Makmur</div>
-          <div class="exp-tab-period">Nov 2024 – Agu 2025</div>
-        </div>
-        <div class="exp-tab" data-exp="e3">
-          <div class="exp-tab-co">Perdana Vokasi Nusantara</div>
-          <div class="exp-tab-period">Agu – Nov 2024</div>
-        </div>
-        <div class="exp-tab" data-exp="e4">
-          <div class="exp-tab-co">Freelance IT Solutions</div>
-          <div class="exp-tab-period">Des 2023 – Sekarang</div>
-        </div>
-        <div class="exp-tab" data-exp="e5">
-          <div class="exp-tab-co">Inovindo Digital Media</div>
-          <div class="exp-tab-period">Agu – Nov 2022</div>
-        </div>
+        <div class="exp-tab active" data-exp="e1"><div class="exp-tab-co">LSP Energi Terbarukan</div><div class="exp-tab-period" data-id="Jan 2026 – Sekarang" data-en="Jan 2026 – Present">Jan 2026 – Sekarang</div></div>
+        <div class="exp-tab" data-exp="e2"><div class="exp-tab-co">Siliwangi Sumber Makmur</div><div class="exp-tab-period">Nov 2024 – Agt 2025</div></div>
+        <div class="exp-tab" data-exp="e3"><div class="exp-tab-co">Perdana Vokasi Nusantara</div><div class="exp-tab-period">Agt – Nov 2024</div></div>
+        <div class="exp-tab" data-exp="e4"><div class="exp-tab-co" data-id="Freelance IT" data-en="Freelance IT">Freelance IT</div><div class="exp-tab-period" data-id="Des 2023 – Sekarang" data-en="Dec 2023 – Present">Des 2023 – Sekarang</div></div>
+        <div class="exp-tab" data-exp="e5"><div class="exp-tab-co">Inovindo Digital Media</div><div class="exp-tab-period">Agt – Nov 2022</div></div>
       </div>
-
       <div>
         <div class="exp-content active" id="e1">
           <div class="exp-company">PT. LSP Energi Terbarukan</div>
-          <div class="exp-role">IT Officer</div>
-          <span class="exp-period-badge">Jan 2026 – Present &#9679; Cimahi, Jawa Barat</span>
+          <div class="exp-role" data-id="IT Officer" data-en="IT Officer">IT Officer</div>
+          <span class="exp-period-badge" data-id="Jan 2026 – Present &#9679; Cimahi, Jawa Barat" data-en="Jan 2026 – Present &#9679; Cimahi, West Java">Jan 2026 – Present &#9679; Cimahi, Jawa Barat</span>
           <ul class="exp-list">
-            <li>Dukungan teknis on-site untuk perangkat laptop, printer, jaringan, dan sistem operasional selama kegiatan sertifikasi</li>
-            <li>Mengelola database operasional: 70+ asesor, 800+ peserta, 60+ skema kompetensi — memastikan akurasi dan ketersediaan data</li>
-            <li>Mengembangkan template dan workflow dokumen operasional untuk mengurangi kesalahan input dan meningkatkan efisiensi administrasi</li>
-            <li>Mengembangkan dan mengelola website company profile sebagai bagian dari transformasi digital</li>
-            <li>Kolaborasi dengan manajemen untuk roadmap digitalisasi: pendaftaran online, manajemen jadwal, pembayaran, sertifikat digital, LMS</li>
+            <li data-id="Dukungan teknis on-site untuk perangkat laptop, printer, jaringan, dan sistem operasional selama kegiatan sertifikasi" data-en="Provided on-site technical support for laptops, printers, networks, and operational systems during certification activities">Dukungan teknis on-site untuk perangkat laptop, printer, jaringan, dan sistem operasional selama kegiatan sertifikasi</li>
+            <li data-id="Mengelola database operasional: 70+ asesor, 800+ peserta, 60+ skema kompetensi — memastikan akurasi dan ketersediaan data" data-en="Managed operational database covering 70+ assessors, 800+ participants, and 60+ competency schemes — ensuring data accuracy and availability">Mengelola database operasional: 70+ asesor, 800+ peserta, 60+ skema kompetensi — memastikan akurasi dan ketersediaan data</li>
+            <li data-id="Mengembangkan template dan workflow dokumen operasional untuk mengurangi kesalahan input dan meningkatkan efisiensi administrasi" data-en="Developed operational document templates and workflows to reduce input errors and improve administrative efficiency">Mengembangkan template dan workflow dokumen operasional untuk mengurangi kesalahan input dan meningkatkan efisiensi administrasi</li>
+            <li data-id="Mengelola layanan website perusahaan: pemeliharaan sistem, pembaruan konten, monitoring untuk mendukung operasional digital" data-en="Managed company website services: system maintenance, content updates, monitoring to support digital operations">Mengelola layanan website perusahaan: pemeliharaan sistem, pembaruan konten, monitoring untuk mendukung operasional digital</li>
+            <li data-id="Kolaborasi dengan manajemen untuk roadmap digitalisasi: pendaftaran online, manajemen jadwal, pembayaran, sertifikat digital, LMS" data-en="Collaborated with management on digitalization roadmap: online registration, schedule management, payments, digital certificates, LMS">Kolaborasi dengan manajemen untuk roadmap digitalisasi: pendaftaran online, manajemen jadwal, pembayaran, sertifikat digital, LMS</li>
           </ul>
           <div class="exp-tags"><span class="exp-tag">IT Support</span><span class="exp-tag">Database Admin</span><span class="exp-tag">Network</span><span class="exp-tag">IT Roadmap</span><span class="exp-tag">Web Mgmt</span></div>
         </div>
-
         <div class="exp-content" id="e2">
           <div class="exp-company">PT. Siliwangi Sumber Makmur</div>
-          <div class="exp-role">Admin Teknik</div>
-          <span class="exp-period-badge">Nov 2024 – Agu 2025 &#9679; Blitar, Jawa Timur</span>
+          <div class="exp-role" data-id="Admin Teknik" data-en="Technical Admin">Admin Teknik</div>
+          <span class="exp-period-badge" data-id="Nov 2024 – Agt 2025 &#9679; Blitar, Jawa Timur" data-en="Nov 2024 – Aug 2025 &#9679; Blitar, East Java">Nov 2024 – Agt 2025 &#9679; Blitar, Jawa Timur</span>
           <ul class="exp-list">
-            <li>Instalasi, konfigurasi, dan maintenance jaringan di lokasi proyek untuk memastikan konektivitas tim lapangan</li>
-            <li>Troubleshooting dan pemeliharaan komputer serta printer untuk meminimalkan downtime operasional</li>
-            <li>Mengembangkan sistem otomasi berbasis Microsoft Excel untuk pengolahan data proyek dan pelaporan biaya</li>
-            <li>Mengelola 50+ laporan proyek, invoice, dan dokumentasi bulanan untuk 2 perusahaan dengan sistem pengarsipan terstruktur</li>
+            <li data-id="Instalasi, konfigurasi, dan maintenance jaringan di lokasi proyek untuk memastikan konektivitas tim lapangan" data-en="Installed, configured, and maintained networks at project sites to ensure connectivity for field teams">Instalasi, konfigurasi, dan maintenance jaringan di lokasi proyek untuk memastikan konektivitas tim lapangan</li>
+            <li data-id="Troubleshooting dan pemeliharaan komputer serta printer untuk meminimalkan downtime operasional" data-en="Troubleshot and maintained computers and printers to minimize operational downtime">Troubleshooting dan pemeliharaan komputer serta printer untuk meminimalkan downtime operasional</li>
+            <li data-id="Mengembangkan sistem otomasi berbasis Microsoft Excel untuk pengolahan data proyek dan pelaporan biaya" data-en="Developed Excel-based automation systems for project data processing and cost reporting">Mengembangkan sistem otomasi berbasis Microsoft Excel untuk pengolahan data proyek dan pelaporan biaya</li>
+            <li data-id="Mengelola 50+ laporan proyek, invoice, dan dokumentasi bulanan untuk 2 perusahaan dengan sistem pengarsipan terstruktur" data-en="Managed 50+ monthly project reports, invoices, and documentation for 2 companies with a structured filing system">Mengelola 50+ laporan proyek, invoice, dan dokumentasi bulanan untuk 2 perusahaan dengan sistem pengarsipan terstruktur</li>
           </ul>
           <div class="exp-tags"><span class="exp-tag">Network Setup</span><span class="exp-tag">Hardware Support</span><span class="exp-tag">Excel Automation</span><span class="exp-tag">Document Mgmt</span></div>
         </div>
-
         <div class="exp-content" id="e3">
           <div class="exp-company">PT. Perdana Vokasi Nusantara</div>
-          <div class="exp-role">IT Support & Web Developer</div>
-          <span class="exp-period-badge">Agu 2024 – Nov 2024 &#9679; Cimahi, Jawa Barat</span>
+          <div class="exp-role" data-id="IT Support" data-en="IT Support">IT Support</div>
+          <span class="exp-period-badge" data-id="Agt 2024 – Nov 2024 &#9679; Cimahi, Jawa Barat" data-en="Aug 2024 – Nov 2024 &#9679; Cimahi, West Java">Agt 2024 – Nov 2024 &#9679; Cimahi, Jawa Barat</span>
           <ul class="exp-list">
-            <li>Single Point of Contact (SPOC) untuk seluruh kebutuhan IT kantor — troubleshooting hardware, software, jaringan, printer</li>
-            <li>Mengembangkan dan memelihara website perusahaan untuk meningkatkan visibilitas organisasi</li>
-            <li>Mendukung pengelolaan dokumentasi 60+ skema sertifikasi profesional bersama 10+ mitra institusi</li>
-            <li>Instalasi, konfigurasi, dan pemeliharaan perangkat kerja untuk operasional kantor tanpa gangguan</li>
+            <li data-id="Single Point of Contact (SPOC) untuk seluruh kebutuhan IT kantor — troubleshooting hardware, software, jaringan, printer" data-en="Served as Single Point of Contact (SPOC) for all office IT needs — hardware, software, network, and printer troubleshooting">Single Point of Contact (SPOC) untuk seluruh kebutuhan IT kantor — troubleshooting hardware, software, jaringan, printer</li>
+            <li data-id="Instalasi, konfigurasi, dan pemeliharaan perangkat kerja agar operasional kantor berjalan tanpa gangguan teknis" data-en="Installed, configured, and maintained work devices to keep office operations running without technical disruption">Instalasi, konfigurasi, dan pemeliharaan perangkat kerja agar operasional kantor berjalan tanpa gangguan teknis</li>
+            <li data-id="Mendukung pengelolaan dokumentasi 60+ skema sertifikasi profesional bersama 10+ mitra institusi dan industri" data-en="Supported documentation management for 60+ professional certification schemes alongside 10+ institutional and industry partners">Mendukung pengelolaan dokumentasi 60+ skema sertifikasi profesional bersama 10+ mitra institusi dan industri</li>
+            <li data-id="Mengelola dan memelihara website perusahaan untuk meningkatkan visibilitas organisasi" data-en="Managed and maintained the company website to improve organizational visibility">Mengelola dan memelihara website perusahaan untuk meningkatkan visibilitas organisasi</li>
           </ul>
           <div class="exp-tags"><span class="exp-tag">IT Support (SPOC)</span><span class="exp-tag">User Support</span><span class="exp-tag">Web Maintenance</span><span class="exp-tag">Documentation</span></div>
         </div>
-
         <div class="exp-content" id="e4">
-          <div class="exp-company">Freelance IT Solutions</div>
-          <div class="exp-role">IT Solutions Specialist</div>
-          <span class="exp-period-badge">Des 2023 – Present &#9679; Bandung, Jawa Barat</span>
+          <div class="exp-company" data-id="Freelance" data-en="Freelance">Freelance</div>
+          <div class="exp-role" data-id="IT Technician & System Maintenance" data-en="IT Technician & System Maintenance">IT Technician & System Maintenance</div>
+          <span class="exp-period-badge" data-id="Des 2023 – Present &#9679; Bandung, Jawa Barat" data-en="Dec 2023 – Present &#9679; Bandung, West Java">Des 2023 – Present &#9679; Bandung, Jawa Barat</span>
           <ul class="exp-list">
-            <li>Solusi digital dan dukungan teknis kepada UMKM: implementasi website, hosting, domain management, maintenance sistem</li>
-            <li>Konfigurasi, deployment, troubleshooting, dan maintenance hosting, email perusahaan, DNS, dan performa website</li>
-            <li>Optimasi SEO: meta tag, kecepatan loading, indexing via Google Search Console untuk meningkatkan visibilitas organik</li>
+            <li data-id="Dukungan teknis kepada UMKM dan perusahaan: instalasi, konfigurasi, troubleshooting, dan pemeliharaan sistem IT" data-en="Provided technical support to SMEs and companies: installation, configuration, troubleshooting, and IT system maintenance">Dukungan teknis kepada UMKM dan perusahaan: instalasi, konfigurasi, troubleshooting, dan pemeliharaan sistem IT</li>
+            <li data-id="Mengelola layanan digital perusahaan: hosting, domain, DNS, email perusahaan, SSL — monitoring dan maintenance berkala" data-en="Managed corporate digital services: hosting, domain, DNS, corporate email, SSL — with regular monitoring and maintenance">Mengelola layanan digital perusahaan: hosting, domain, DNS, email perusahaan, SSL — monitoring dan maintenance berkala</li>
+            <li data-id="Konfigurasi, deployment, dan pemeliharaan aplikasi berbasis web serta optimasi performa sistem untuk keandalan layanan" data-en="Configured, deployed, and maintained web-based applications, and optimized system performance for service reliability">Konfigurasi, deployment, dan pemeliharaan aplikasi berbasis web serta optimasi performa sistem untuk keandalan layanan</li>
           </ul>
-          <div class="exp-tags"><span class="exp-tag">Hosting</span><span class="exp-tag">Domain & DNS</span><span class="exp-tag">Email Server</span><span class="exp-tag">SEO</span><span class="exp-tag">Web Maintenance</span></div>
+          <div class="exp-tags"><span class="exp-tag">Hosting</span><span class="exp-tag">Domain & DNS</span><span class="exp-tag">Email Server</span><span class="exp-tag">SSL</span><span class="exp-tag">System Maintenance</span></div>
         </div>
-
         <div class="exp-content" id="e5">
           <div class="exp-company">PT. Inovindo Digital Media</div>
-          <div class="exp-role">Internship — Web Developer</div>
-          <span class="exp-period-badge">Agu – Nov 2022 &#9679; Bandung, Indonesia</span>
+          <div class="exp-role" data-id="Internship — Web Developer" data-en="Internship — Web Developer">Internship — Web Developer</div>
+          <span class="exp-period-badge" data-id="Agt – Nov 2022 &#9679; Bandung, Indonesia" data-en="Aug – Nov 2022 &#9679; Bandung, Indonesia">Agt – Nov 2022 &#9679; Bandung, Indonesia</span>
           <ul class="exp-list">
-            <li>Membangun platform e-commerce dropshipping menggunakan Laravel — UI/UX, backend logic, integrasi database</li>
-            <li>Kolaborasi dalam siklus pengembangan tim: testing, code review, revisi iteratif</li>
+            <li data-id="Mendukung pengembangan dan implementasi aplikasi web berbasis Laravel: konfigurasi database, pengujian sistem, dan troubleshooting" data-en="Supported the development and implementation of a Laravel-based web application: database configuration, system testing, and troubleshooting">Mendukung pengembangan dan implementasi aplikasi web berbasis Laravel: konfigurasi database, pengujian sistem, dan troubleshooting</li>
+            <li data-id="Kolaborasi dalam siklus pengembangan tim: testing, code review, revisi iteratif untuk memastikan aplikasi berjalan optimal" data-en="Collaborated within the team's development cycle: testing, code review, and iterative revisions to ensure optimal application performance">Kolaborasi dalam siklus pengembangan tim: testing, code review, revisi iteratif untuk memastikan aplikasi berjalan optimal</li>
           </ul>
           <div class="exp-tags"><span class="exp-tag">Laravel</span><span class="exp-tag">MySQL</span><span class="exp-tag">HTML/CSS/JS</span><span class="exp-tag">Git</span></div>
         </div>
@@ -253,18 +226,153 @@
   </div>
 </section>
 
+<!-- ══ CERTIFICATIONS ══ -->
+<section id="certifications">
+  <div class="section-inner">
+    <p class="section-label" data-id="// certifications" data-en="// certifications">// certifications</p>
+    <h2 class="section-title" data-id="Sertifikasi & Kredensial" data-en="Certifications & Credentials">Sertifikasi & Kredensial</h2>
+
+    <!-- Stats bar -->
+    <div class="cert-stats reveal">
+      <div class="cert-stat-card">
+        <span class="cert-stat-num counter-animated" data-target="3">0</span>
+        <div class="cert-stat-label" data-id="Total Sertifikasi" data-en="Total Certifications">Total Sertifikasi</div>
+      </div>
+      <div class="cert-stat-card">
+        <span class="cert-stat-num counter-animated" data-target="2">0</span>
+        <div class="cert-stat-label" data-id="Google Certified" data-en="Google Certified">Google Certified</div>
+      </div>
+      <div class="cert-stat-card">
+        <span class="cert-stat-num counter-animated" data-target="1">0</span>
+        <div class="cert-stat-label" data-id="Cisco Certified" data-en="Cisco Certified">Cisco Certified</div>
+      </div>
+    </div>
+
+    <div class="cert-grid">
+
+      <!-- CARD 1: Google IT Support -->
+      <div class="flip-wrap reveal" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div>
+              <div class="cert-issuer-logo">
+                <div class="cert-issuer-dot" style="background:#4285f4"></div>
+                Google · Coursera
+              </div>
+              <div class="cert-name">Google IT Support Professional Certificate</div>
+            </div>
+            <div class="cert-meta">
+              <span class="cert-year">2023</span>
+              <span class="cert-badge-mini cert-badge-active">&#10003; Verified</span>
+            </div>
+            <div class="cert-flip-hint" data-id="hover / tap untuk detail &#8594;" data-en="hover / tap for details &#8594;">hover / tap untuk detail &#8594;</div>
+          </div>
+          <div class="flip-back">
+            <div class="cert-back-title" data-id="Skills yang dicakup" data-en="Skills Covered">Skills yang dicakup</div>
+            <div class="cert-skills-list">
+              <span class="cert-skill-tag">Technical Support</span>
+              <span class="cert-skill-tag">Networking</span>
+              <span class="cert-skill-tag">OS Admin</span>
+              <span class="cert-skill-tag">System Admin</span>
+              <span class="cert-skill-tag">Security</span>
+              <span class="cert-skill-tag">Troubleshooting</span>
+              <span class="cert-skill-tag">IT Infrastructure</span>
+            </div>
+            <a href="https://www.coursera.org/professional-certificates/google-it-support" target="_blank" class="cert-verify-btn" onclick="event.stopPropagation()">&#127279; Verify Certificate</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2: Google Linux & SQL -->
+      <div class="flip-wrap reveal" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div>
+              <div class="cert-issuer-logo">
+                <div class="cert-issuer-dot" style="background:#34a853"></div>
+                Google · Coursera
+              </div>
+              <div class="cert-name">Tools of the Trade: Linux and SQL</div>
+            </div>
+            <div class="cert-meta">
+              <span class="cert-year">2023</span>
+              <span class="cert-badge-mini cert-badge-active">&#10003; Verified</span>
+            </div>
+            <div class="cert-flip-hint" data-id="hover / tap untuk detail &#8594;" data-en="hover / tap for details &#8594;">hover / tap untuk detail &#8594;</div>
+          </div>
+          <div class="flip-back">
+            <div class="cert-back-title" data-id="Skills yang dicakup" data-en="Skills Covered">Skills yang dicakup</div>
+            <div class="cert-skills-list">
+              <span class="cert-skill-tag">Linux CLI</span>
+              <span class="cert-skill-tag">Bash Scripting</span>
+              <span class="cert-skill-tag">SQL Queries</span>
+              <span class="cert-skill-tag">File Permissions</span>
+              <span class="cert-skill-tag">User Management</span>
+              <span class="cert-skill-tag">Database Basics</span>
+            </div>
+            <a href="https://www.coursera.org/learn/linux-and-sql" target="_blank" class="cert-verify-btn" onclick="event.stopPropagation()">&#127279; Verify Certificate</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3: Cisco Packet Tracer -->
+      <div class="flip-wrap reveal" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div>
+              <div class="cert-issuer-logo">
+                <div class="cert-issuer-dot" style="background:#1ba0d7"></div>
+                Cisco · Networking Academy
+              </div>
+              <div class="cert-name">Cisco Packet Tracer</div>
+            </div>
+            <div class="cert-meta">
+              <span class="cert-year">2023</span>
+              <span class="cert-badge-mini cert-badge-active">&#10003; Verified</span>
+            </div>
+            <div class="cert-flip-hint" data-id="hover / tap untuk detail &#8594;" data-en="hover / tap for details &#8594;">hover / tap untuk detail &#8594;</div>
+          </div>
+          <div class="flip-back">
+            <div class="cert-back-title" data-id="Skills yang dicakup" data-en="Skills Covered">Skills yang dicakup</div>
+            <div class="cert-skills-list">
+              <span class="cert-skill-tag">Network Simulation</span>
+              <span class="cert-skill-tag">Router Config</span>
+              <span class="cert-skill-tag">Switch Config</span>
+              <span class="cert-skill-tag">LAN/WAN Design</span>
+              <span class="cert-skill-tag">TCP/IP</span>
+              <span class="cert-skill-tag">Network Topology</span>
+            </div>
+            <a href="https://www.netacad.com/courses/packet-tracer" target="_blank" class="cert-verify-btn" onclick="event.stopPropagation()">&#127279; Verify Certificate</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Next cert target -->
+    <div style="margin-top:32px;padding:20px 24px;background:var(--card);border:1px dashed var(--border);border-radius:10px;display:flex;align-items:center;gap:16px" class="reveal">
+      <div style="font-size:24px">&#127919;</div>
+      <div>
+        <div style="font-family:var(--mono);font-size:10px;color:var(--amber);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px" data-id="In Progress / Next Target" data-en="In Progress / Next Target">In Progress / Next Target</div>
+        <div style="font-size:13px;color:var(--text)" data-id="CompTIA A+ &nbsp;&#183;&nbsp; ITIL 4 Foundation &nbsp;&#183;&nbsp; Cisco CCNA" data-en="CompTIA A+ &nbsp;&#183;&nbsp; ITIL 4 Foundation &nbsp;&#183;&nbsp; Cisco CCNA">CompTIA A+ &nbsp;&#183;&nbsp; ITIL 4 Foundation &nbsp;&#183;&nbsp; Cisco CCNA</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <!-- ACHIEVEMENTS -->
 <section id="achievements" style="background:var(--surface)">
   <div class="section-inner">
-    <p class="section-label">// by the numbers</p>
-    <h2 class="section-title">Pencapaian Terukur</h2>
+    <p class="section-label" data-id="// by the numbers" data-en="// by the numbers">// by the numbers</p>
+    <h2 class="section-title" data-id="Pencapaian Terukur" data-en="Measurable Achievements">Pencapaian Terukur</h2>
     <div class="ach-grid">
-      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="800" data-suffix="+">0</span><div class="ach-desc">Peserta sertifikasi dalam database operasional</div></div>
-      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="70" data-suffix="+">0</span><div class="ach-desc">Asesor aktif yang didukung teknis &amp; administratif</div></div>
-      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="60" data-suffix="+">0</span><div class="ach-desc">Skema kompetensi yang dikelola dokumentasinya</div></div>
-      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="50" data-suffix="+">0</span><div class="ach-desc">Laporan proyek &amp; invoice bulanan untuk 2 perusahaan</div></div>
-      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="10" data-suffix="+">0</span><div class="ach-desc">Mitra institusi &amp; industri yang dokumentasinya disupport</div></div>
-      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="100" data-suffix="+">0</span><div class="ach-desc">Relawan dikoordinasikan di Akar Muda Indonesia</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="800" data-suffix="+">0</span><div class="ach-desc" data-id="Peserta sertifikasi dalam database operasional" data-en="Certification participants in the operational database">Peserta sertifikasi dalam database operasional</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="70" data-suffix="+">0</span><div class="ach-desc" data-id="Asesor aktif yang didukung teknis &amp; administratif" data-en="Active assessors supported technically & administratively">Asesor aktif yang didukung teknis &amp; administratif</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="60" data-suffix="+">0</span><div class="ach-desc" data-id="Skema kompetensi yang dikelola dokumentasinya" data-en="Competency schemes managed and documented">Skema kompetensi yang dikelola dokumentasinya</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="50" data-suffix="+">0</span><div class="ach-desc" data-id="Laporan proyek &amp; invoice bulanan untuk 2 perusahaan" data-en="Monthly project reports & invoices for 2 companies">Laporan proyek &amp; invoice bulanan untuk 2 perusahaan</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="10" data-suffix="+">0</span><div class="ach-desc" data-id="Mitra institusi &amp; industri yang dokumentasinya disupport" data-en="Institutional & industry partners with supported documentation">Mitra institusi &amp; industri yang dokumentasinya disupport</div></div>
+      <div class="ach-card reveal"><span class="ach-num counter-animated" data-target="100" data-suffix="+">0</span><div class="ach-desc" data-id="Peserta organisasi akar muda" data-en="organization participants in Akar Muda">Peserta organisasi akar muda</div></div>
     </div>
   </div>
 </section>
@@ -273,26 +381,14 @@
 <section id="contact">
   <div class="section-inner">
     <div class="contact-inner">
-      <p class="section-label">// get in touch</p>
-      <h2 class="section-title">Mari Terhubung</h2>
-      <p class="contact-sub">Tertarik kolaborasi atau punya kebutuhan IT? Jangan ragu menghubungi saya.</p>
+      <p class="section-label" data-id="// get in touch" data-en="// get in touch">// get in touch</p>
+      <h2 class="section-title" data-id="Mari Terhubung" data-en="Let's Connect">Mari Terhubung</h2>
+      <p class="contact-sub" data-id="Tertarik kolaborasi atau punya kebutuhan IT? Jangan ragu menghubungi saya." data-en="Interested in collaborating or have an IT need? Feel free to reach out.">Tertarik kolaborasi atau punya kebutuhan IT? Jangan ragu menghubungi saya.</p>
       <div class="contact-grid reveal">
-        <a href="mailto:naufal.nur.fauzii@gmail.com" class="contact-card">
-          <div class="contact-icon">&#9993;</div>
-          <div><div class="contact-label">Email</div><div class="contact-val">naufal.nur.fauzii@gmail.com</div></div>
-        </a>
-        <a href="https://linkedin.com/in/naufal-nur-fauzi" target="_blank" class="contact-card">
-          <div class="contact-icon">in</div>
-          <div><div class="contact-label">LinkedIn</div><div class="contact-val">naufal-nur-fauzi</div></div>
-        </a>
-        <a href="tel:+62895393911716" class="contact-card">
-          <div class="contact-icon">&#9743;</div>
-          <div><div class="contact-label">WhatsApp</div><div class="contact-val">+62 895 393 911 716</div></div>
-        </a>
-        <a href="https://github.com/NaufalNurFauziii" target="_blank" class="contact-card">
-          <div class="contact-icon">&#11835;</div>
-          <div><div class="contact-label">GitHub</div><div class="contact-val">NaufalNurFauziii</div></div>
-        </a>
+        <a href="mailto:naufal.nur.fauzii@gmail.com" class="contact-card"><div class="contact-icon">&#9993;</div><div><div class="contact-label">Email</div><div class="contact-val">naufal.nur.fauzii@gmail.com</div></div></a>
+        <a href="https://linkedin.com/in/naufal-nur-fauzi" target="_blank" class="contact-card"><div class="contact-icon">in</div><div><div class="contact-label">LinkedIn</div><div class="contact-val">naufal-nur-fauzi</div></div></a>
+        <a href="tel:+62895393911716" class="contact-card"><div class="contact-icon">&#9743;</div><div><div class="contact-label">WhatsApp</div><div class="contact-val">+62 895 393 911 716</div></div></a>
+        <a href="https://github.com/NaufalNurFauziii" target="_blank" class="contact-card"><div class="contact-icon">&#11835;</div><div><div class="contact-label">GitHub</div><div class="contact-val">NaufalNurFauziii</div></div></a>
       </div>
     </div>
   </div>
@@ -301,177 +397,55 @@
 <footer>&#169; 2026 Naufal Nur Fauzi &nbsp;&#183;&nbsp; IT Support Professional &nbsp;&#183;&nbsp; Bandung, Indonesia</footer>
 
 <script>
-// ── PARTICLES ──
+// PARTICLES
+(function(){const c=document.getElementById('particles-canvas');const ctx=c.getContext('2d');let W,H,pts=[];function resize(){W=c.width=innerWidth;H=c.height=innerHeight;init()}function init(){pts=[];for(let i=0;i<60;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.5+.5})}function draw(){ctx.clearRect(0,0,W,H);pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(0,150,200,.35)';ctx.fill()});for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.sqrt(dx*dx+dy*dy);if(d<120){ctx.beginPath();ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y);ctx.strokeStyle=`rgba(0,150,200,${.15*(1-d/120)})`;ctx.lineWidth=.5;ctx.stroke()}}requestAnimationFrame(draw)}window.addEventListener('resize',resize);resize();draw()})();
+
+// LANGUAGE SWITCH
 (function(){
-  const c=document.getElementById('particles-canvas');
-  const ctx=c.getContext('2d');
-  let W,H,pts=[];
-  function resize(){W=c.width=innerWidth;H=c.height=innerHeight;init()}
-  function init(){pts=[];for(let i=0;i<60;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.5+.5})}
-  function draw(){
-    ctx.clearRect(0,0,W,H);
-    pts.forEach(p=>{
-      p.x+=p.vx;p.y+=p.vy;
-      if(p.x<0||p.x>W)p.vx*=-1;
-      if(p.y<0||p.y>H)p.vy*=-1;
-      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-      ctx.fillStyle='rgba(0,150,200,.35)';ctx.fill();
+  const roleSets={
+    id:['IT Support Officer','IT Operations Specialist','Database Administrator','Network Technician','IT Solutions Specialist','System Maintenance'],
+    en:['IT Support Officer','IT Operations Specialist','Database Administrator','Network Technician','IT Solutions Specialist','System Maintenance']
+  };
+  let currentLang='id';
+  function applyLang(lang){
+    document.querySelectorAll('[data-id][data-en]').forEach(el=>{
+      const val = lang==='en' ? el.dataset.en : el.dataset.id;
+      el.innerHTML = val;
     });
-    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
-      const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.sqrt(dx*dx+dy*dy);
-      if(d<120){ctx.beginPath();ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y);ctx.strokeStyle=`rgba(0,150,200,${.15*(1-d/120)})`;ctx.lineWidth=.5;ctx.stroke()}
-    }
-    requestAnimationFrame(draw);
+    document.querySelectorAll('.lang-opt').forEach(o=>o.classList.toggle('active', o.dataset.lang===lang));
+    document.documentElement.lang = lang;
+    currentLang = lang;
   }
-  window.addEventListener('resize',resize);
-  resize();draw();
-})();
-
-// ── TYPING HERO ──
-(function(){
-  const roles=['IT Support Officer','IT Operations Specialist','Database Administrator','Network Technician','IT Solutions Specialist'];
-  const el=document.getElementById('typed-role');
-  let ri=0,ci=0,del=false,wait=0;
-  function tick(){
-    if(wait>0){wait--;setTimeout(tick,80);return}
-    const role=roles[ri];
-    if(!del){
-      el.innerHTML=role.slice(0,ci+1)+'<span class="cursor-blink"></span>';
-      ci++;
-      if(ci===role.length){del=true;wait=28;}
-      setTimeout(tick,90);
-    } else {
-      el.innerHTML=role.slice(0,ci-1)+'<span class="cursor-blink"></span>';
-      ci--;
-      if(ci===0){del=false;ri=(ri+1)%roles.length;wait=8;}
-      setTimeout(tick,45);
-    }
-  }
-  tick();
-})();
-
-// ── TERMINAL TYPEWRITER ──
-(function(){
-  const body=document.getElementById('terminal-body');
-  const lines=[
-    {type:'cmd',path:'~/',cmd:'whoami'},
-    {type:'out',text:'<span class="val">naufal</span> — IT Support Professional @ LSP Energi Terbarukan'},
-    {type:'cmd',path:'~/',cmd:'cat status.json'},
-    {type:'out',text:'{ <span class="val">"available"</span>: true, <span class="ok">"uptime"</span>: "2.5yr", <span class="val">"location"</span>: "Bandung" }'},
-    {type:'cmd',path:'~/',cmd:'ping -c 3 skills'},
-    {type:'out',text:'<span class="ok">64 bytes</span>: Hardware, Networking, OS Admin — <span class="val">3/3 packets received</span>'},
-    {type:'out',text:'<span class="ok">64 bytes</span>: Database, IT Ops, Web Infra — <span class="val">3/3 packets received</span>'},
-    {type:'cmd',path:'~/',cmd:'cat certs.txt'},
-    {type:'out',text:'<span class="ok">✓</span> Google IT Support Fundamental Certificate\n<span class="ok">✓</span> Cisco Packet Tracer'},
-    {type:'cmd',path:'~/',cmd:'./connect --mode=hire'},
-    {type:'out',text:'<span class="ok">Connection established.</span> Ready to collaborate!'},
-    {type:'idle'},
-  ];
-  let li=0,ci=0,phase='cmd';
-  function nextLine(){
-    if(li>=lines.length)return;
-    const line=lines[li];
-    if(line.type==='idle'){body.innerHTML+=`<div class="t-line"><span class="t-path">~/</span><span class="t-prompt">$</span>&nbsp;<span class="t-cursor"></span></div>`;return}
-    if(line.type==='out'){
-      const d=document.createElement('div');d.className='t-out';d.innerHTML=line.text.replace(/\n/g,'<br>');body.appendChild(d);li++;setTimeout(nextLine,400);return;
-    }
-    if(line.type==='cmd'){
-      const row=document.createElement('div');row.className='t-line';
-      row.innerHTML=`<span class="t-path">${line.path}</span><span class="t-prompt">$</span>&nbsp;<span class="t-cmd" id="tc-${li}"></span><span class="t-cursor" id="tcur-${li}"></span>`;
-      body.appendChild(row);
-      let cIdx=0;
-      const cmdEl=document.getElementById(`tc-${li}`);
-      const interval=setInterval(()=>{
-        if(cIdx<line.cmd.length){cmdEl.textContent+=line.cmd[cIdx++];}
-        else{
-          clearInterval(interval);
-          const cur=document.getElementById(`tcur-${li}`);if(cur)cur.remove();
-          li++;setTimeout(nextLine,200);
-        }
-      },60);
-    }
-  }
-  setTimeout(nextLine,800);
-})();
-
-// ── SCROLL REVEAL ──
-(function(){
-  const obs=new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
-  },{threshold:.1});
-  document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
-})();
-
-// ── SKILL BARS ──
-(function(){
-  const obs=new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{
-      if(e.isIntersecting){
-        e.target.querySelectorAll('.skill-bar').forEach(b=>{b.style.width=b.dataset.w+'%'});
-      }
-    });
-  },{threshold:.2});
-  document.querySelectorAll('.skills-panel').forEach(p=>obs.observe(p));
-})();
-
-// ── SKILLS TABS ──
-document.querySelectorAll('.tab-btn').forEach(btn=>{
-  btn.addEventListener('click',()=>{
-    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
-    document.querySelectorAll('.skills-panel').forEach(p=>p.classList.remove('active'));
-    btn.classList.add('active');
-    const panel=document.getElementById(btn.dataset.panel);
-    panel.classList.add('active');
-    setTimeout(()=>{
-      panel.querySelectorAll('.skill-bar').forEach(b=>{b.style.width='0';void b.offsetWidth;b.style.width=b.dataset.w+'%'});
-    },50);
-  });
-});
-
-// ── EXP TABS ──
-document.querySelectorAll('.exp-tab').forEach(tab=>{
-  tab.addEventListener('click',()=>{
-    document.querySelectorAll('.exp-tab').forEach(t=>t.classList.remove('active'));
-    document.querySelectorAll('.exp-content').forEach(c=>c.classList.remove('active'));
-    tab.classList.add('active');
-    document.getElementById(tab.dataset.exp).classList.add('active');
-  });
-});
-
-// ── COUNTER ──
-(function(){
-  const obs=new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{
-      if(!e.isIntersecting)return;
-      const el=e.target;
-      const target=parseFloat(el.dataset.target);
-      const dec=parseInt(el.dataset.decimal||0);
-      const suf=el.dataset.suffix||'';
-      let start=0;const dur=1400;const startTime=performance.now();
-      function step(now){
-        const t=Math.min((now-startTime)/dur,1);
-        const val=target*t;
-        el.textContent=(dec?val.toFixed(dec):Math.floor(val))+suf;
-        if(t<1)requestAnimationFrame(step);
-        else el.textContent=(dec?target.toFixed(dec):target)+suf;
-      }
-      requestAnimationFrame(step);
-      obs.unobserve(el);
-    });
-  },{threshold:.3});
-  document.querySelectorAll('.counter-animated').forEach(el=>obs.observe(el));
-})();
-
-// ── ACTIVE NAV on scroll ──
-(function(){
-  const secs=document.querySelectorAll('section[id]');
-  const links=document.querySelectorAll('.nav-link');
-  window.addEventListener('scroll',()=>{
-    let cur='';
-    secs.forEach(s=>{if(scrollY>=s.offsetTop-80)cur=s.id});
-    links.forEach(l=>{l.classList.toggle('active',l.getAttribute('href')==='#'+cur)});
+  document.getElementById('lang-switch').addEventListener('click', (e)=>{
+    const opt = e.target.closest('.lang-opt');
+    if(!opt) return;
+    applyLang(opt.dataset.lang);
   });
 })();
+
+// TYPING
+(function(){const roles=['IT Support Officer','IT Operations Specialist','Database Administrator','Network Technician','IT Solutions Specialist','System Maintenance'];const el=document.getElementById('typed-role');let ri=0,ci=0,del=false,wait=0;function tick(){if(wait>0){wait--;setTimeout(tick,80);return}const role=roles[ri];if(!del){el.innerHTML=role.slice(0,ci+1)+'<span class="cursor-blink"></span>';ci++;if(ci===role.length){del=true;wait=28;}setTimeout(tick,90)}else{el.innerHTML=role.slice(0,ci-1)+'<span class="cursor-blink"></span>';ci--;if(ci===0){del=false;ri=(ri+1)%roles.length;wait=8;}setTimeout(tick,45)}}tick()})();
+
+// TERMINAL
+(function(){const body=document.getElementById('terminal-body');const lines=[{type:'cmd',path:'~/',cmd:'whoami'},{type:'out',text:'<span class="val">naufal</span> — IT Support Professional @ LSP Energi Terbarukan'},{type:'cmd',path:'~/',cmd:'cat status.json'},{type:'out',text:'{ <span class="val">"available"</span>: true, <span class="ok">"uptime"</span>: "2.5yr", <span class="val">"location"</span>: "Bandung" }'},{type:'cmd',path:'~/',cmd:'ping -c 3 skills'},{type:'out',text:'<span class="ok">64 bytes</span>: Hardware, Networking, OS Admin — <span class="val">3/3 ok</span>'},{type:'out',text:'<span class="ok">64 bytes</span>: SQL, IT Ops, System Maintenance — <span class="val">3/3 ok</span>'},{type:'cmd',path:'~/',cmd:'ls certs/'},{type:'out',text:'<span class="ok">✓</span> google-it-support.cert\n<span class="ok">✓</span> linux-and-sql.cert\n<span class="ok">✓</span> cisco-packet-tracer.cert'},{type:'cmd',path:'~/',cmd:'./connect --mode=hire'},{type:'out',text:'<span class="ok">Connection established.</span> Ready to collaborate!'},{type:'idle'}];let li=0;function nextLine(){if(li>=lines.length)return;const line=lines[li];if(line.type==='idle'){body.innerHTML+=`<div class="t-line"><span class="t-path">~/</span><span class="t-prompt">$</span>&nbsp;<span class="t-cursor"></span></div>`;return}if(line.type==='out'){const d=document.createElement('div');d.className='t-out';d.innerHTML=line.text.replace(/\n/g,'<br>');body.appendChild(d);li++;setTimeout(nextLine,400);return}if(line.type==='cmd'){const row=document.createElement('div');row.className='t-line';row.innerHTML=`<span class="t-path">${line.path}</span><span class="t-prompt">$</span>&nbsp;<span class="t-cmd" id="tc-${li}"></span><span class="t-cursor" id="tcur-${li}"></span>`;body.appendChild(row);let cIdx=0;const cmdEl=document.getElementById(`tc-${li}`);const interval=setInterval(()=>{if(cIdx<line.cmd.length){cmdEl.textContent+=line.cmd[cIdx++]}else{clearInterval(interval);const cur=document.getElementById(`tcur-${li}`);if(cur)cur.remove();li++;setTimeout(nextLine,200)}},60)}}setTimeout(nextLine,800)})();
+
+// REVEAL
+(function(){const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:.1});document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el))})();
+
+// SKILL BARS
+(function(){const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting)e.target.querySelectorAll('.skill-bar').forEach(b=>{b.style.width=b.dataset.w+'%'})})},{threshold:.2});document.querySelectorAll('.skills-panel').forEach(p=>obs.observe(p))})();
+
+// SKILLS TABS
+document.querySelectorAll('.tab-btn').forEach(btn=>{btn.addEventListener('click',()=>{document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));document.querySelectorAll('.skills-panel').forEach(p=>p.classList.remove('active'));btn.classList.add('active');const panel=document.getElementById(btn.dataset.panel);panel.classList.add('active');setTimeout(()=>{panel.querySelectorAll('.skill-bar').forEach(b=>{b.style.width='0';void b.offsetWidth;b.style.width=b.dataset.w+'%'})},50)})});
+
+// EXP TABS
+document.querySelectorAll('.exp-tab').forEach(tab=>{tab.addEventListener('click',()=>{document.querySelectorAll('.exp-tab').forEach(t=>t.classList.remove('active'));document.querySelectorAll('.exp-content').forEach(c=>c.classList.remove('active'));tab.classList.add('active');document.getElementById(tab.dataset.exp).classList.add('active')})});
+
+// COUNTER
+(function(){const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;const target=parseFloat(el.dataset.target);const dec=parseInt(el.dataset.decimal||0);const suf=el.dataset.suffix||'';const dur=1400;const startTime=performance.now();function step(now){const t=Math.min((now-startTime)/dur,1);const val=target*t;el.textContent=(dec?val.toFixed(dec):Math.floor(val))+suf;if(t<1)requestAnimationFrame(step);else el.textContent=(dec?target.toFixed(dec):target)+suf}requestAnimationFrame(step);obs.unobserve(el)})},{threshold:.3});document.querySelectorAll('.counter-animated').forEach(el=>obs.observe(el))})();
+
+// ACTIVE NAV
+(function(){const secs=document.querySelectorAll('section[id]');const links=document.querySelectorAll('.nav-link');window.addEventListener('scroll',()=>{let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-80)cur=s.id});links.forEach(l=>{l.classList.toggle('active',l.getAttribute('href')==='#'+cur)})})})();
 </script>
 </body>
 </html>
